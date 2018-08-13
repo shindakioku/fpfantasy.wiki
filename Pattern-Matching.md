@@ -17,7 +17,7 @@ print('0 = ${a(0)}, 1 = ${a(1)}, 2 = ${a(2)()}, 3 = ${a(3)}');
 ```
 
 And the same with functions
-```
+```dart
 var a = matching(0, () => 0)
                 (1, 1)
                 (2, () => () => 2)
