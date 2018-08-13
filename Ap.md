@@ -4,7 +4,8 @@ Takes the List of functions and list with data, call the each function from list
 
 ```dart
 var addToEnd = (_) => '${_} END';
-var result = ap([addToEnd, capitalize], ['some', 'String']); // capitalize - from Utils (FpFantasy)
+var result = ap([addToEnd, capitalize], ['some', 'String']);
+// capitalize - from Utils (FpFantasy)
 
 print('${result}'); // Some END String END
 ```
