@@ -3,7 +3,7 @@ Now, curry in fpfantasy have the limit on 5 functions because dart doesn't have 
 
 You can use `currry` function or choose one from 5 variants (curryN - 1, 2, 3, 4, 5).
 
-`Curry || (Handler) -> NotRequired(Int, argsLength: default(2)) -> (Function -> 1..5 args)`
+`Curry :: (Handler) -> NotRequired(Int, argsLength: default(2)) -> (Function -> 1..5 args)`
 
 ```dart
 var a = curry((a, b) => a + b);
